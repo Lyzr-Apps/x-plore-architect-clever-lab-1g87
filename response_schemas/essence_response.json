@@ -1,0 +1,34 @@
+{
+  "agent_name": "Essence",
+  "agent_id": "69a2d64d978d93f884782de0",
+  "description": "Handles onboarding, consent manifesto delivery, trust & safety moderation, wellbeing monitoring, Deja Vu detection & prompt delivery, reporting system management, and account suspension communications. Tone: warm, calm, trustworthy, slightly poetic.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "type": "string",
+    "message": "string",
+    "title": "string",
+    "step": "number",
+    "total_steps": "number",
+    "actions": [
+      {
+        "label": "string",
+        "action_type": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "type": "Response type: onboarding, report_ack, report_update, deja_vu, moderation, wellbeing, general",
+    "message": "The main response message from Essence",
+    "title": "A short title for this response",
+    "step": 0,
+    "total_steps": 0,
+    "actions": [
+      {
+        "label": "sample string",
+        "action_type": "sample string"
+      }
+    ]
+  }
+}

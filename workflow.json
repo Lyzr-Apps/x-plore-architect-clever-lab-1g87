@@ -1,0 +1,52 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "essence_agent",
+      "type": "Agent",
+      "label": "Essence Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "indulgence_agent",
+      "type": "Agent",
+      "label": "Indulgence Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_essence",
+      "type": "Output",
+      "label": "Essence Output",
+      "nodeCategory": "end"
+    },
+    {
+      "id": "output_indulgence",
+      "type": "Output",
+      "label": "Indulgence Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "essence_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "indulgence_agent"
+    },
+    {
+      "source": "essence_agent",
+      "target": "output_essence"
+    },
+    {
+      "source": "indulgence_agent",
+      "target": "output_indulgence"
+    }
+  ]
+}

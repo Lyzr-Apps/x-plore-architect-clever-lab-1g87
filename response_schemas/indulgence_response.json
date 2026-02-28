@@ -1,0 +1,42 @@
+{
+  "agent_name": "Indulgence",
+  "agent_id": "69a2d64de02cb3038620367a",
+  "description": "Handles Go Wild onboarding & paywall conversion, Dirty Secrets Locker & Dark Desires guidance, Silver Tongue message suggestion delivery, Get Wet Go Wet activation coaching, and permission request coaching. Tone: smooth, confident, warm, slightly suggestive.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "type": "string",
+    "message": "string",
+    "title": "string",
+    "suggestions": [
+      {
+        "tone": "string",
+        "text": "string"
+      }
+    ],
+    "actions": [
+      {
+        "label": "string",
+        "action_type": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "type": "Response type: go_wild_prompt, silver_tongue, get_wet, permission_coach, content_guide, general",
+    "message": "The main response message from Indulgence",
+    "title": "A short title for this response",
+    "suggestions": [
+      {
+        "tone": "The tone of the suggestion: playful, thoughtful, or bold",
+        "text": "The suggested message text"
+      }
+    ],
+    "actions": [
+      {
+        "label": "sample string",
+        "action_type": "sample string"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "agents": {
+    "essence": {
+      "agent_id": "69a2d64d978d93f884782de0",
+      "name": "Essence",
+      "type": "independent"
+    },
+    "indulgence": {
+      "agent_id": "69a2d64de02cb3038620367a",
+      "name": "Indulgence",
+      "type": "independent"
+    }
+  },
+  "knowledge_base": {
+    "rag_id": "69a2d61ff572c99c0ffbf62f",
+    "name": "X-plore Platform Spec"
+  }
+}
